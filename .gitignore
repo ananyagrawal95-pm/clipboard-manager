@@ -1,0 +1,9 @@
+# Built app and compiled programs (recreate them with ./build.sh)
+*.app
+ClipboardManager
+learning-steps/**/app
+learning-steps/**/watcher
+learning-steps/**/ClipboardMenu
+
+# macOS clutter
+.DS_Store

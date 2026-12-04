@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  Info.plist: the "ID card" every Mac app has. macOS reads it to learn
+  the app's name, which program to run, and how it should behave.
+-->
+<plist version="1.0">
+<dict>
+    <!-- The name shown in Finder and Login Items -->
+    <key>CFBundleName</key>
+    <string>Clipboard Manager</string>
+    <key>CFBundleDisplayName</key>
+    <string>Clipboard Manager</string>
+
+    <!-- A unique ID for the app, written like a reversed web address -->
+    <key>CFBundleIdentifier</key>
+    <string>local.clipboardmanager</string>
+
+    <!-- The program inside the app to run (Contents/MacOS/ClipboardManager) -->
+    <key>CFBundleExecutable</key>
+    <string>ClipboardManager</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+
+    <!-- true = menu bar app only: no Dock icon, no app menu -->
+    <key>LSUIElement</key>
+    <true/>
+</dict>
+</plist>
