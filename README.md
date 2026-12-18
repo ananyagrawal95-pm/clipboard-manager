@@ -14,7 +14,9 @@ Me, on my Mac.
 
 ## What it does
 
-TODO(Ananya): add a screenshot of the ⌘⇧V search box, taken with harmless test text in the history (it shows whatever you've copied).
+<img src="screenshots/search.png" alt="The ⌘⇧V search box listing recent copied text" width="520">
+
+*The ⌘⇧V search box, filled with test text.*
 
 - The 📋 icon in the menu bar lists your last 20 copied items. Click one to copy it again.
 - **⌘⇧V** in any app opens a search box. Type to filter, ↑ ↓ to pick, Return to copy.
@@ -24,8 +26,7 @@ TODO(Ananya): add a screenshot of the ⌘⇧V search box, taken with harmless te
 ## Product decisions
 
 1. **Skip passwords.** Items that password managers mark as secret are never saved, so the history doesn't become a list of my passwords.
-2. **Text only.** Copied images and files are skipped.
-   TODO(Ananya): why text only, and why keep the last 20 items?
+2. **Text only, last 20 items.** Copied images and files are skipped, and only the 20 most recent items are kept. This keeps the menu short enough to scan, and keeps the saved history file small: one screenshot can be several megabytes.
 3. **A shortcut that needs no special permissions.** ⌘⇧V uses an older Apple API (Carbon) because it works in every app without asking for special permissions.
 4. **Built in small steps to learn.** The [`learning-steps/`](learning-steps) folder keeps each stage: watch the clipboard → menu bar icon → save history → search box. The final app is one Swift file with no Xcode project.
 
